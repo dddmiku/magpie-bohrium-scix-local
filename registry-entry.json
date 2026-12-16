@@ -1,0 +1,11 @@
+{
+  "package": "@magpie-community/opencode-bohrium-auth",
+  "name": "玻尔·科学空间",
+  "providers": [
+    "bohrium"
+  ],
+  "summary": {
+    "en": "Bohrium Science Space (com.bohrium.scix) for magpie / OpenCode: isolated QR & web sign-in, multi-account rotation & renewal, live Sigma model catalog with permission preflight & photon multipliers, native tool calls & reasoning stream, multimodal image pass-through, photon balance buckets and CARSI daily check-in.",
+    "zh": "玻尔·科学空间（com.bohrium.scix）Magpie / OpenCode 插件：独立隔离窗口扫码/网页登录、多账号防串号与自动续期、Sigma 实时模型拉取与权限校验、光子倍率与真实能力标注、原生工具调用与推理流透传（兼容 DSH/AGY）、多模态直传图片与纯文本全局 Vision 兜底、光子余额分桶与号池切换、CARSI 每日光子签到。"
+  }
+}
