@@ -8,6 +8,17 @@
 
 ---
 
+## 本地版说明（0.1.0-local.1）
+
+本仓库是 `Yakap168/magpie-bohrium-scix` 的本地 fork，修复了玻尔客户端 0.11.8 协议升级后的两个问题：
+
+- `POST /llm/chat/completions` 与 `/llm/responses` 现在会带上 `?tag=shrimp-brain-v2`；
+- 每个请求生成 `X-SciX-Execution`（base64url JSON，含 `scenario: "local_agent"`、`purpose: "agent"`、`version: 1` 与一组 UUID），解决上游 `400 invalid request` 与无执行上下文时的 128 KB 兜底 `413`。
+
+插件以本地路径安装时 Magpie 不会自动更新覆盖（`autoUpdate: "off"`）。
+
+---
+
 ## 核心特性
 
 1. **隔离窗口扫码 / 网页登录与多账号防串号**
